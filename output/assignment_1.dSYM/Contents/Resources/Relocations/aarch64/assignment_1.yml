@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/taha/Downloads/Lab1Code/output/assignment_1'
+relocations:     []
+...
